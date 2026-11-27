@@ -10,6 +10,7 @@ Please see [the README](./README.md) for details of added rules.
 ## Unversioned
 
 - Fix the Angular app preset's component selector configuration for Angular ESLint 20.6 and later, supporting kebab-case elements and camelCase attributes
+- Allow `ngx-component-display` to accept any `cds-display-*` class in the component's `host` metadata, such as `host: { class: 'cds-display-block' }`
 
 ## 7.0.0
 
