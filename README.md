@@ -168,7 +168,12 @@ To avoid messy and circular imports:
 
 ### ngx-component-display
 
-_Ensure Angular components have a display property set._
+_Ensure Angular components have a display mode set._
+
+A component passes when either:
+
+- its `@Component` `host` metadata has a static `class` containing a `cds-display-*` class, such as `cds-display-block`, `cds-display-inline` or `cds-display-inline-block`, possibly among other classes: `host: { class: 'cds-display-block h-100' }`.
+- it defines the display property: `@HostBinding('class.cds-display-block') readonly cdsDisplay = true;`. When both forms are present, the property is still checked.
 
 Config:
 
