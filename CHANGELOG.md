@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Please see [the README](./README.md) for details of added rules.
 
-## Unversioned
+## 7.1.0
 
 - Fix the Angular app preset's component selector configuration for Angular ESLint 20.6 and later, supporting kebab-case elements and camelCase attributes
 - Allow `ngx-component-display` to accept any `cds-display-*` class in the component's `host` metadata, such as `host: { class: 'cds-display-block' }`
